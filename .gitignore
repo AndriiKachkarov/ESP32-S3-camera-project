@@ -1,0 +1,10 @@
+.pio/
+.venv/
+.history/
+captures/
+web/node_modules/
+web/dist/
+.firebase/
+.vscode/
+include/secrets.h
+.DS_Store
